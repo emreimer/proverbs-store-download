@@ -1,0 +1,1 @@
+Download the Microsoft Store package from the Releases page.
